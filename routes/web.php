@@ -18,6 +18,8 @@ use App\Livewire\Home;
 use App\Livewire\Browse;
 use App\Livewire\ShopShow;
 use App\Livewire\Checkout;
+use App\Livewire\OrderTracking;
+use App\Livewire\CustomerDashboard;
 
 Route::get('/', Home::class)->name('home');
 Route::get('/browse', Browse::class)->name('browse');
