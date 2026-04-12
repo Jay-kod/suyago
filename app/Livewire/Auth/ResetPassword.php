@@ -37,9 +37,11 @@ class ResetPassword extends Component
                 'token' => $this->token,
             ],
             function ($user, $password) {
-                $user->password = Hash::make($password);
+                $user->forceFill([
+                    'password' => Hash::make($password)
+                ])->save();
+                
                 $user->setRememberToken(Str::random(60));
-                $user->save();
             }
         );
 
