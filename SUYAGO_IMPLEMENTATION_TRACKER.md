@@ -78,7 +78,7 @@ This document serves as our master checklist and progress tracker. As a standard
 ## 🛡️ PHASE 8: Admin & Moderation Dashboard
 - [x] Global Overview & Alert Center (System health KPIs)
 - [x] Live Order Monitor (Global map/list view of all active orders)
-- [ ] Vendor & Rider KYC Approvals Workflow
+- [x] Vendor & Rider KYC Approvals Workflow
 - [ ] Dispute Resolution Center (Override capabilities, Refund execution)
 - [ ] Financial Overviews & Manual Withdrawal Approvals
 
