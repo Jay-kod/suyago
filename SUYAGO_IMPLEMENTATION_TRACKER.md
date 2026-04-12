@@ -57,8 +57,8 @@ This document serves as our master checklist and progress tracker. As a standard
 - [x] Single Shop & Menu View (Dynamic availability & variations)
 - [x] Cart System (Livewire sliding drawer, state retention)
 - [x] Checkout Flow (Google Maps Distance ETA, Fee calculation, Paystack redirect)
-- [ ] Live Order Tracking (Livewire polling / WebSockets mapping to the 17 statuses)
-- [ ] Customer Dashboard (Order history, profiles, settings)
+- [x] Live Order Tracking (Livewire polling / WebSockets mapping to the 17 statuses)
+- [x] Customer Dashboard (Order history, profiles, settings)
 
 ## 🏪 PHASE 6: Vendor Ecosystem
 - [ ] Vendor Onboarding Component Flow (5-step Livewire wizard)
