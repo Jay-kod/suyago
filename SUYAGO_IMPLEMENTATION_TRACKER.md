@@ -52,7 +52,7 @@ This document serves as our master checklist and progress tracker. As a standard
 - [x] Develop Refund Engine (Full/Partial reversals, Escrow rollback logic)
 
 ## 🧍 PHASE 5: Customer Journey
-- [ ] Homepage (Visitor UI with PWA prompts)
+- [x] Homepage (Visitor UI with PWA prompts)
 - [ ] Browse Page (Livewire dynamic search, filtering, Redis caching optimization)
 - [ ] Single Shop & Menu View (Dynamic availability & variations)
 - [ ] Cart System (Livewire sliding drawer, state retention)
