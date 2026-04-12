@@ -18,7 +18,7 @@ class OrderReferenceService
     {
         do {
             $reference = 'ORD-' . date('Ymd') . '-' . strtoupper(Str::random(9));
-        } while (Order::where('order_reference', $reference)->exists());
+        } while (Order::where('reference', $reference)->exists());
 
         return $reference;
     }
