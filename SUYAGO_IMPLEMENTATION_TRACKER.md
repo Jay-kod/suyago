@@ -65,7 +65,7 @@ This document serves as our master checklist and progress tracker. As a standard
 - [x] Shop Overview Dashboard (KPls, active status toggles)
 - [x] Live Order Management System (Auto-refresh incoming, Accept/Reject SLAs, Prepare/Ready states)
 - [x] Menu & Inventory Manager (CRUD, stock toggles, image optimization via Cloudinary)
-- [ ] Financial Dashboard (Wallet view, Withdrawal requests)
+- [x] Financial Dashboard (Wallet view, Withdrawal requests)
 - [ ] Ratings Management & Promo Code Generator
 
 ## 🏍️ PHASE 7: Rider Mechanics
