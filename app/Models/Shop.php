@@ -51,6 +51,21 @@ class Shop extends Model
         return $this->status === 'active';
     }
 
+    public function getAverageRatingAttribute()
+    {
+        return $this->rating_average ?? 0;
+    }
+
+    public function getRatingCountAttribute()
+    {
+        return $this->ratings()->count();
+    }
+
+    public function getDeliveryTimeEstimateAttribute()
+    {
+        return 30; // Mock delivery time roughly 30 mins
+    }
+
     public function vendor()
     {
         return $this->belongsTo(Vendor::class);
