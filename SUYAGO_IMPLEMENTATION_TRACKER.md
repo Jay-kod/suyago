@@ -80,7 +80,7 @@ This document serves as our master checklist and progress tracker. As a standard
 - [x] Live Order Monitor (Global map/list view of all active orders)
 - [x] Vendor & Rider KYC Approvals Workflow
 - [x] Dispute Resolution Center (Override capabilities, Refund execution)
-- [ ] Financial Overviews & Manual Withdrawal Approvals
+- [x] Financial Overviews & Manual Withdrawal Approvals
 
 ## 👑 PHASE 9: Super Admin Override
 - [ ] Admin User Management (Creation, permission trimming)
