@@ -70,9 +70,8 @@ class Checkout extends Component
         // Assume all items in cart are from the same shop for MVP
         $firstItem = reset($this->cart);
         $shopId = $firstItem['shop_id'];
-        $shop = Shop::find($shopId);
 
-        DB::transaction(function () use ($refService, $paystackService, $shop) {
+        $paystackData = DB::transaction(function () use ($refService, $shopId) {
             $order = Order::create([
                 'reference' => $refService->generateOrderReference(),
                 'customer_id' => Auth::id(),
@@ -81,8 +80,7 @@ class Checkout extends Component
                 'subtotal' => $this->subtotal,
                 'delivery_fee' => $this->delivery_fee,
                 'night_surcharge' => $this->night_surcharge,
-                // Commission rate handles platform cut per Vendor agreement. Defaults to 5% if not set.
-                'commission_rate' => 5.00, 
+                'commission_rate' => 5.00,
                 'total_amount' => $this->total,
                 'delivery_address' => $this->delivery_address,
                 'special_instructions' => $this->special_instructions,
@@ -99,8 +97,11 @@ class Checkout extends Component
                 ]);
             }
 
-            // Prepare Paystack redirect
-            $paystackData = [
+            // Clear Cart before redirecting
+            Session::forget('cart');
+
+            // Return Paystack redirect data out of transaction
+            return [
                 'amount' => $this->total * 100, // kobo
                 'email' => Auth::user()->email,
                 'reference' => $order->reference,
@@ -110,15 +111,12 @@ class Checkout extends Component
                     'customer_id' => Auth::id(),
                     'type' => 'order',
                 ],
-                // Return dynamically to a webhook or redirect based callback
                 'callback_url' => route('payment.callback')
             ];
-
-            // Clear Cart before redirecting
-            Session::forget('cart');
-
-            return $paystackService->initializePayment($paystackData);
         });
+
+        // Outside transaction to avoid HttpResponseException rollbacks
+        return $paystackService->initializePayment($paystackData);
     }
 
     public function render()
