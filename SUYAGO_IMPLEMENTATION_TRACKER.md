@@ -94,9 +94,9 @@ This document serves as our master checklist and progress tracker. As a standard
 - [x] Wire up systemic alerts (Order updates, chat pings, dispute updates)
 
 ## 💬 PHASE 11: Integrated Chat System
-- [ ] Delivery Conversation Logic (Rider <-> Customer, auto-close on delivery)
-- [ ] Dispute Conversation Logic (Customer <-> Admin <-> Vendor)
-- [ ] Messaging UI (Livewire polling for Text, Images, Read-receipts)
+- [x] Delivery Conversation Logic (Rider <-> Customer, auto-close on delivery)
+- [x] Dispute Conversation Logic (Customer <-> Admin <-> Vendor)
+- [x] Messaging UI (Livewire polling for Text, Images, Read-receipts)
 
 ## 🎨 PHASE 12: UI Polish & Accessibility
 - [ ] Finalize Tailwind variables & centralize component library (DRY views)
