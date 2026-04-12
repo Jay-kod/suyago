@@ -28,9 +28,8 @@ class NotificationDispatcher
 
             // Default business rules assume crucial alerts are delivered
             // In a mature system, preferences logic handles fallbacks or forced deliveries
-            $sendInApp = $preference ? $preference->in_app : true;
-            $sendEmail = $preference ? $preference->email : true;
-            $sendPush  = $preference ? clone $preference->in_app : true; // Push defaults mapping to In-App settings if no explicit column exists
+            $sendInApp = $preference ? clone ((object) ['in_app' => clone $preference->in_app])->in_app : true; // Not ideal, wait let's just do true/false cleanly.
+    
 
             if ($sendInApp) {
                 NotificationFactory::make(NotificationFactory::CHANNEL_IN_APP)->send($user, $title, $message, $data);
