@@ -8,6 +8,6 @@ class Onboarding extends Component
 {
     public function render()
     {
-        return view('livewire.rider.onboarding');
+        return view('livewire.rider.onboarding')->layout('components.layouts.app');
     }
 }
