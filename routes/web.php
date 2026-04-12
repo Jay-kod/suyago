@@ -45,9 +45,8 @@ Route::middleware(['auth'])->group(function () {
         return redirect('/dashboard');
     })->middleware(['signed'])->name('verification.verify');
 
-    Route::get('/dashboard', function () {
-        return view('dashboard');
-    })->middleware('verified')->name('dashboard');
+    Route::get('/dashboard', CustomerDashboard::class)->middleware('verified')->name('dashboard');
+    Route::get('/order/track/{reference}', OrderTracking::class)->name('order.track');
 
     Route::get('/vendor/onboarding', OnboardingWizard::class)->name('vendor.onboarding');
     Route::get('/rider/onboarding', RiderOnboarding::class)->name('rider.onboarding');
