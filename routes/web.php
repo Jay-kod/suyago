@@ -49,6 +49,8 @@ Route::middleware(['auth'])->group(function () {
     Route::get('/order/track/{reference}', OrderTracking::class)->name('order.track');
 
     Route::get('/vendor/onboarding', OnboardingWizard::class)->name('vendor.onboarding');
+    Route::get('/vendor/dashboard', \App\Livewire\Vendor\Dashboard::class)->name('vendor.dashboard');
+    Route::get('/vendor/orders', \App\Livewire\Vendor\OrderManagement::class)->name('vendor.orders');
     Route::get('/rider/onboarding', RiderOnboarding::class)->name('rider.onboarding');
 
     Route::post('/logout', function (Request $request) {
