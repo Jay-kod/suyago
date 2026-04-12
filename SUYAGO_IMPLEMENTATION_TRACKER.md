@@ -86,7 +86,7 @@ This document serves as our master checklist and progress tracker. As a standard
 - [x] Admin User Management (Creation, permission trimming)
 - [x] Global Systems Configuration (Commission rates, Referral settings)
 - [x] Deep Analytics & Activity Log Auditing (Spatie Activitylog UI)
-- [ ] CMS & Document Management (T&Cs, Privacy, Email templates)
+- [x] CMS & Document Management (T&Cs, Privacy, Email templates)
 
 ## 🔔 PHASE 10: Notification & Real-Time Engine
 - [ ] Abstract Notification Services (Factory pattern for In-app, Email, Push)
