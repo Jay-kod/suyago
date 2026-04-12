@@ -40,8 +40,14 @@ class PaystackWebhookController extends Controller
             if ($event->event === 'charge.success') {
                 $this->handleChargeSuccess($event->data);
             }
-            
-            // Note: can handle transfer.success, transfer.failed etc here
+            elseif ($event->event === 'transfer.success') {
+                $withdrawalService = app(\App\Services\WithdrawalService::class);
+                $withdrawalService->processTransferWebhook($event->data->reference, 'success');
+            }
+            elseif (in_array($event->event, ['transfer.failed', 'transfer.reversed'])) {
+                $withdrawalService = app(\App\Services\WithdrawalService::class);
+                $withdrawalService->processTransferWebhook($event->data->reference, 'failed');
+            }
 
         } catch (\Exception $e) {
             Log::error('Paystack webhook handling error: ' . $e->getMessage());
