@@ -46,6 +46,11 @@ class Shop extends Model
         'rating_average'  => 'float',
     ];
 
+    public function getIsOpenAttribute()
+    {
+        return $this->status === 'active';
+    }
+
     public function vendor()
     {
         return $this->belongsTo(Vendor::class);
