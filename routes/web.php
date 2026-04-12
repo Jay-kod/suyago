@@ -50,3 +50,19 @@ Route::middleware(['auth'])->group(function () {
         return redirect('/');
     })->name('logout');
 });
+
+
+// Admin Auth Routes
+Route::prefix('admin')->name('admin.')->group(function () {
+    Route::get('/login', \App\Livewire\Admin\Auth\Login::class)->middleware('guest')->name('login');
+    Route::get('/two-factor-challenge', \App\Livewire\Admin\Auth\TwoFactorChallenge::class)->name('two-factor');
+
+    Route::middleware(['auth', 'role:admin|super-admin'])->group(function () {
+        Route::get('/dashboard', function () {
+            return 'admin dashboard';
+        })->name('dashboard');
+        
+        Route::get('/profile/two-factor-setup', \App\Livewire\Admin\Profile\TwoFactorSetup::class)->name('profile.two-factor-setup');
+    });
+});
+
