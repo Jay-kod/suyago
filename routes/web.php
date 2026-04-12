@@ -1,0 +1,52 @@
+<?php
+
+use App\Livewire\Auth\ForgotPassword;
+use App\Livewire\Auth\Login;
+use App\Livewire\Auth\Register as CustomerRegister;
+use App\Livewire\Vendor\Auth\Register as VendorRegister;
+use App\Livewire\Rider\Auth\Register as RiderRegister;
+use App\Livewire\Auth\ResetPassword;
+use App\Livewire\Auth\VerifyEmail;
+use App\Livewire\Vendor\OnboardingWizard;
+use App\Livewire\Rider\Onboarding as RiderOnboarding;
+use Illuminate\Foundation\Auth\EmailVerificationRequest;
+use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Auth;
+use Illuminate\Support\Facades\Route;
+
+Route::get('/', function () {
+    return view('welcome');
+});
+
+Route::middleware('guest')->group(function () {
+    Route::get('/register', CustomerRegister::class)->name('register');
+    Route::get('/login', Login::class)->name('login');
+    Route::get('/forgot-password', ForgotPassword::class)->name('password.request');
+    Route::get('/reset-password/{token}/{email}', ResetPassword::class)->name('password.reset');
+    Route::get('/vendor/register', VendorRegister::class)->name('vendor.register');
+    Route::get('/rider/register', RiderRegister::class)->name('rider.register');
+});
+
+Route::middleware(['auth'])->group(function () {
+    Route::get('/email/verify', VerifyEmail::class)
+        ->name('verification.notice');
+
+    Route::get('/email/verify/{id}/{hash}', function (EmailVerificationRequest $request) {
+        $request->fulfill();
+        return redirect('/dashboard');
+    })->middleware(['signed'])->name('verification.verify');
+
+    Route::get('/dashboard', function () {
+        return view('dashboard');
+    })->middleware('verified')->name('dashboard');
+
+    Route::get('/vendor/onboarding', OnboardingWizard::class)->name('vendor.onboarding');
+    Route::get('/rider/onboarding', RiderOnboarding::class)->name('rider.onboarding');
+
+    Route::post('/logout', function (Request $request) {
+        Auth::logout();
+        $request->session()->invalidate();
+        $request->session()->regenerateToken();
+        return redirect('/');
+    })->name('logout');
+});
