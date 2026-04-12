@@ -21,6 +21,9 @@ use App\Livewire\ShopShow;
 Route::get('/', Home::class)->name('home');
 Route::get('/browse', Browse::class)->name('browse');
 Route::get('/shop/{shop:slug}', ShopShow::class)->name('shop.show');
+Route::get('/checkout', function() {
+    return 'checkout page coming soon!';
+})->name('checkout');
 
 Route::middleware('guest')->group(function () {
     Route::get('/register', CustomerRegister::class)->name('register');
