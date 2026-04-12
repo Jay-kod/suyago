@@ -49,7 +49,7 @@ This document serves as our master checklist and progress tracker. As a standard
 - [x] Build Wallet System Core (Escrow creation, Release mechanisms, Frozen state logic)
 - [x] Develop Commission Engine (Automated % deductions on escrow release)
 - [x] Build Withdrawal System (Paystack Transfers API integration)
-- [ ] Develop Refund Engine (Full/Partial reversals, Escrow rollback logic)
+- [x] Develop Refund Engine (Full/Partial reversals, Escrow rollback logic)
 
 ## 🧍 PHASE 5: Customer Journey
 - [ ] Homepage (Visitor UI with PWA prompts)
