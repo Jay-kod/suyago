@@ -89,7 +89,7 @@ This document serves as our master checklist and progress tracker. As a standard
 - [x] CMS & Document Management (T&Cs, Privacy, Email templates)
 
 ## 🔔 PHASE 10: Notification & Real-Time Engine
-- [ ] Abstract Notification Services (Factory pattern for In-app, Email, Push)
+- [x] Abstract Notification Services (Factory pattern for In-app, Email, Push)
 - [ ] Horizon Queue Workers Setup & WebPush Integration
 - [ ] Wire up systemic alerts (Order updates, chat pings, dispute updates)
 
