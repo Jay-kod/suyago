@@ -44,8 +44,8 @@ This document serves as our master checklist and progress tracker. As a standard
 
 ## 💳 PHASE 4: Financial Core Engine (Payment & Wallets)
 *Strict requirement: All monetary movements must use `DB::transaction()`.*
-- [ ] Implement robust `OrderReferenceService` (Idempotent generator)
-- [ ] Integrate Paystack (Initialization, Verification, Secure Webhook handler)
+- [x] Implement robust `OrderReferenceService` (Idempotent generator)
+- [x] Integrate Paystack (Initialization, Verification, Secure Webhook handler)
 - [ ] Build Wallet System Core (Escrow creation, Release mechanisms, Frozen state logic)
 - [ ] Develop Commission Engine (Automated % deductions on escrow release)
 - [ ] Build Withdrawal System (Paystack Transfers API integration)
