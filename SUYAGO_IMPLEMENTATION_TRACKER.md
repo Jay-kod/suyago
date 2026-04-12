@@ -53,7 +53,7 @@ This document serves as our master checklist and progress tracker. As a standard
 
 ## 🧍 PHASE 5: Customer Journey
 - [x] Homepage (Visitor UI with PWA prompts)
-- [ ] Browse Page (Livewire dynamic search, filtering, Redis caching optimization)
+- [x] Browse Page (Livewire dynamic search, filtering, Redis caching optimization)
 - [ ] Single Shop & Menu View (Dynamic availability & variations)
 - [ ] Cart System (Livewire sliding drawer, state retention)
 - [ ] Checkout Flow (Google Maps Distance ETA, Fee calculation, Paystack redirect)
