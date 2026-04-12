@@ -73,7 +73,7 @@ This document serves as our master checklist and progress tracker. As a standard
 - [x] Available Orders Feed (Bolt-style nearest-neighbor algorithm, Live alerts)
 - [x] Active Delivery Tracking Flow (Status progression, location caching)
 - [x] Rider Financials (Wallet view, earnings graph, withdrawals)
-- [ ] Zone & Pricing Configurator (Night pricing requests)
+- [x] Zone & Pricing Configurator (Night pricing requests)
 
 ## 🛡️ PHASE 8: Admin & Moderation Dashboard
 - [ ] Global Overview & Alert Center (System health KPIs)
