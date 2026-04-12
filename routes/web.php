@@ -14,9 +14,11 @@ use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', function () {
-    return view('welcome');
-});
+use App\Livewire\Home;
+use App\Livewire\Browse;
+
+Route::get('/', Home::class)->name('home');
+Route::get('/browse', Browse::class)->name('browse');
 
 Route::middleware('guest')->group(function () {
     Route::get('/register', CustomerRegister::class)->name('register');
