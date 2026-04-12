@@ -33,6 +33,8 @@ Route::middleware('guest')->group(function () {
 });
 
 Route::middleware(['auth'])->group(function () {
+    Route::get('/checkout', Checkout::class)->name('checkout');
+    
     Route::get('/email/verify', VerifyEmail::class)
         ->name('verification.notice');
 
