@@ -11,7 +11,7 @@ class PushChannel implements NotificationChannelInterface
     public function send(User $user, string $title, string $message, array $data = []): void
     {
         // Guard check for webpush trait capability on user instance
-        if (method_construct($user, 'pushSubscriptions') && $user->pushSubscriptions()->count() > 0) {
+        if (method_exists($user, 'pushSubscriptions') && $user->pushSubscriptions()->count() > 0) {
             $user->notify(new GenericPushNotification($title, $message, $data));
         }
     }
