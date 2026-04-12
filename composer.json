@@ -12,6 +12,7 @@
         "intervention/image": "^2.7",
         "laravel-notification-channels/webpush": "^9.0",
         "laravel/framework": "^10.10",
+        "laravel/horizon": "*",
         "laravel/sanctum": "^3.3",
         "laravel/tinker": "^2.8",
         "livewire/livewire": "^4.2",
