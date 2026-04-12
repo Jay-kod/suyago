@@ -46,7 +46,7 @@ This document serves as our master checklist and progress tracker. As a standard
 *Strict requirement: All monetary movements must use `DB::transaction()`.*
 - [x] Implement robust `OrderReferenceService` (Idempotent generator)
 - [x] Integrate Paystack (Initialization, Verification, Secure Webhook handler)
-- [ ] Build Wallet System Core (Escrow creation, Release mechanisms, Frozen state logic)
+- [x] Build Wallet System Core (Escrow creation, Release mechanisms, Frozen state logic)
 - [ ] Develop Commission Engine (Automated % deductions on escrow release)
 - [ ] Build Withdrawal System (Paystack Transfers API integration)
 - [ ] Develop Refund Engine (Full/Partial reversals, Escrow rollback logic)
