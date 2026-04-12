@@ -4,6 +4,7 @@ namespace App\Livewire\Vendor;
 
 use Livewire\Component;
 use Livewire\Attributes\Layout;
+use Livewire\Attributes\Url;
 use App\Models\Order;
 use Illuminate\Support\Facades\Auth;
 
@@ -12,6 +13,7 @@ class OrderManagement extends Component
     public $shop;
     
     // Status filters
+    #[Url]
     public $filter = 'all'; // all, pending, active, completed
 
     public function mount()
