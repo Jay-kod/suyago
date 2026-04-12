@@ -37,9 +37,9 @@ This document serves as our master checklist and progress tracker. As a standard
 ## 🔐 PHASE 3: Authentication & Authorization
 - [x] Set up Eloquent Relationships & Spatie Role/Permission seeders
 - [x] Create custom Middleware (RoleCheck, SingleSession, VerifiedUser, SuspendedCheck)
-- [ ] Build Customer Auth Flow (Register, OTP/Email Verification, Login, Password Reset)
-- [ ] Build Vendor Auth Flow (Register, Pending Approval State, Onboarding Wizard)
-- [ ] Build Rider Auth Flow (Registration, Document Upload, Pending State)
+- [x] Build Customer Auth Flow (Register, OTP/Email Verification, Login, Password Reset)
+- [x] Build Vendor Auth Flow (Register, Pending Approval State, Onboarding Wizard)
+- [x] Build Rider Auth Flow (Registration, Document Upload, Pending State)
 - [ ] Build Admin & Super Admin Auth Flows (Integration of 2FA)
 
 ## 💳 PHASE 4: Financial Core Engine (Payment & Wallets)
