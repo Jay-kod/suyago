@@ -53,7 +53,7 @@
                 </div>
             </div>
             <div class="bg-gray-50 px-5 py-3">
-                <div class="text-sm"><a href="#" class="font-medium text-amber-600 hover:text-amber-500">View pending</a></div>
+                <div class="text-sm"><a href="{{ route('vendor.orders', ['filter' => 'pending']) }}" class="font-medium text-amber-600 hover:text-amber-500">View pending</a></div>
             </div>
         </div>
 
@@ -72,7 +72,7 @@
                 </div>
             </div>
             <div class="bg-gray-50 px-5 py-3">
-                <div class="text-sm"><a href="#" class="font-medium text-amber-600 hover:text-amber-500">Manage active</a></div>
+                <div class="text-sm"><a href="{{ route('vendor.orders', ['filter' => 'active']) }}" class="font-medium text-amber-600 hover:text-amber-500">Manage active</a></div>
             </div>
         </div>
 
