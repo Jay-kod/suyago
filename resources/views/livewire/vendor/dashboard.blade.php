@@ -110,7 +110,7 @@
                 </div>
             </div>
             <div class="bg-gray-50 px-5 py-3">
-                <div class="text-sm"><a href="#" class="font-medium text-amber-600 hover:text-amber-500">Wallet balance</a></div>
+                <div class="text-sm"><a href="{{ route('vendor.financials') }}" class="font-medium text-amber-600 hover:text-amber-500">Wallet balance</a></div>
             </div>
         </div>
     </div>
