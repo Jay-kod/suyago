@@ -90,7 +90,7 @@ This document serves as our master checklist and progress tracker. As a standard
 
 ## 🔔 PHASE 10: Notification & Real-Time Engine
 - [x] Abstract Notification Services (Factory pattern for In-app, Email, Push)
-- [ ] Horizon Queue Workers Setup & WebPush Integration
+- [x] Horizon Queue Workers Setup & WebPush Integration
 - [ ] Wire up systemic alerts (Order updates, chat pings, dispute updates)
 
 ## 💬 PHASE 11: Integrated Chat System
