@@ -66,7 +66,7 @@ This document serves as our master checklist and progress tracker. As a standard
 - [x] Live Order Management System (Auto-refresh incoming, Accept/Reject SLAs, Prepare/Ready states)
 - [x] Menu & Inventory Manager (CRUD, stock toggles, image optimization via Cloudinary)
 - [x] Financial Dashboard (Wallet view, Withdrawal requests)
-- [ ] Ratings Management & Promo Code Generator
+- [x] Ratings Management & Promo Code Generator
 
 ## 🏍️ PHASE 7: Rider Mechanics
 - [ ] Rider Onboarding Component (Document uploads, zone selection)
