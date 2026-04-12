@@ -66,3 +66,15 @@ Route::prefix('admin')->name('admin.')->group(function () {
     });
 });
 
+// Paystack Payment Return Callback
+Route::get('/payment/callback', function (Request $request) {
+    $paystackService = app(\App\Services\PaystackService::class);
+    $paymentDetails = $paystackService->verifyPayment();
+    
+    if ($paymentDetails && $paymentDetails['data']['status'] === 'success') {
+        return redirect()->route('dashboard')->with('success', 'Payment successful!');
+    }
+    
+    return redirect()->route('dashboard')->with('error', 'Payment failed or cancelled.');
+})->name('payment.callback');
+
