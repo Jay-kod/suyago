@@ -71,7 +71,7 @@ This document serves as our master checklist and progress tracker. As a standard
 ## 🏍️ PHASE 7: Rider Mechanics
 - [x] Rider Onboarding Component (Document uploads, zone selection)
 - [x] Available Orders Feed (Bolt-style nearest-neighbor algorithm, Live alerts)
-- [ ] Active Delivery Tracking Flow (Status progression, location caching)
+- [x] Active Delivery Tracking Flow (Status progression, location caching)
 - [ ] Rider Financials (Wallet view, earnings graph, withdrawals)
 - [ ] Zone & Pricing Configurator (Night pricing requests)
 
