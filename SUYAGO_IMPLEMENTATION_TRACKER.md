@@ -61,7 +61,7 @@ This document serves as our master checklist and progress tracker. As a standard
 - [x] Customer Dashboard (Order history, profiles, settings)
 
 ## 🏪 PHASE 6: Vendor Ecosystem
-- [ ] Vendor Onboarding Component Flow (5-step Livewire wizard)
+- [x] Vendor Onboarding Component Flow (5-step Livewire wizard)
 - [ ] Shop Overview Dashboard (KPls, active status toggles)
 - [ ] Live Order Management System (Auto-refresh incoming, Accept/Reject SLAs, Prepare/Ready states)
 - [ ] Menu & Inventory Manager (CRUD, stock toggles, image optimization via Cloudinary)
